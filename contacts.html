@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroHub Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="top"></div>
+    <div class="page-container">
+        <header>
+            <a href="index.html" class="logo">Electro<span>Hub</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li class="menu-item-has-children">
+                        <a href="catalog.html">Каталог ▾</a>
+                        <div class="submenu">
+                            <a href="catalog.html#laptops">Ноутбуки</a>
+                            <a href="catalog.html#phones">Смартфони</a>
+                            <a href="catalog.html#audio">Аудіо</a>
+                        </div>
+                    </li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+            <form class="search-box">
+                <input type="text" placeholder="Я шукаю...">
+                <button type="button">🔍</button>
+            </form>
+        </header>
+
+        <aside>
+            <h3>Категорії</h3>
+            <ul>
+                <li><a href="catalog.html#laptops">💻 Ноутбуки</a></li>
+                <li><a href="catalog.html#phones">📱 Смартфони</a></li>
+                <li><a href="catalog.html#cameras">📷 Фототехніка</a></li>
+                <li><a href="catalog.html#audio">🎧 Навушники</a></li>
+                <li><a href="catalog.html#watches">⌚ Smart Watch</a></li>
+            </ul>
+            <div style="margin-top: 40px; padding: 20px; background: #eff6ff; border-radius: 10px;">
+                <h4 style="color: #2563eb; margin-bottom: 10px;">Знижки</h4>
+                <p style="font-size: 13px; color: #64748b;">Сезонний розпродаж Apple техніки.</p>
+            </div>
+        </aside>
+        <main>
+
+    <h1>Контакти</h1>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
+        <form class="contact-form">
+            <label>Ім'я <input type="text" placeholder="Ваше ім'я"></label>
+            <label>Email <input type="email" placeholder="email@example.com"></label>
+            <label>Повідомлення <textarea rows="5"></textarea></label>
+            <button type="button" onclick="alert('Відправлено!')">Надіслати</button>
+        </form>
+        <div>
+            <h3>Наші дані</h3>
+            <p>📍 Могли би тут бути</p>
+            <p>📞 Але їх не буде)</p>
+        </div>
+    </div>
+
+        </main>
+        <footer>
+            <p>&copy; 2025 ElectroHub Inc. Всі права захищено.</p>
+        </footer>
+    </div>
+    <a href="#top" class="fixed-btn" title="Вгору">⬆</a>
+</body>
+</html>
